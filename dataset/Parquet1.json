@@ -17,7 +17,9 @@
 		"type": "Parquet",
 		"typeProperties": {
 			"location": {
-				"type": "AzureBlobFSLocation"
+				"type": "AzureBlobFSLocation",
+				"folderPath": "landing",
+				"fileSystem": "caresync"
 			},
 			"compressionCodec": "snappy"
 		},
