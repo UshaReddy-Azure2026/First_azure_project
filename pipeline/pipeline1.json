@@ -51,7 +51,7 @@
 						"type": "DatasetReference",
 						"parameters": {
 							"container": "caresync",
-							"folder": "landing"
+							"folder": "test"
 						}
 					}
 				]
