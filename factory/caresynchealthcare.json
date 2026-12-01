@@ -1,0 +1,16 @@
+{
+	"name": "caresynchealthcare",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4136b5e4-e331-4061-ad81-78c6a4e53545",
+		"tenantId": "e63c394c-4a05-49ef-8992-848fbfde8dd6"
+	}
+}
